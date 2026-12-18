@@ -1,5 +1,13 @@
 # Teeline
 
+## RAAKH Network fork context
+
+This repository is an upstream research fork maintained within [RAAKH Network](https://github.com/RaakhNet) — Transportation & Logistics — for evaluation of route optimization and solver integration. Teeline is not an original RAAKH product. Original authorship, upstream links, MIT license and the original README below are retained. RAAKH-specific research should be documented separately; no performance superiority or production readiness is claimed.
+
+Related product: [FFN Interoperability](https://github.com/RaakhNet/ffn).
+
+---
+
 Teeline is a solver for the symmetric Traveling Salesman Problem, written in Rust.
 
 > *The Traveling Salesman Problem (TSP) is the search for a minimum cost Hamiltonian circuit connecting a set of locations.* — [source](http://www.optimization-online.org/DB_FILE/2017/12/6370.pdf)
